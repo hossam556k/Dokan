@@ -1,5 +1,5 @@
 {
-  "originHash" : "71d40ff577cc167f230916f3e51b3636c947b6800fa5434a3d7b7337a93e6e18",
+  "originHash" : "1e4cfced9ecb956c6a52cc2d1ab2280632056afbfbc8530237206013a2369ed0",
   "pins" : [
     {
       "identity" : "abseil-cpp-binary",
@@ -152,6 +152,15 @@
       "state" : {
         "revision" : "132aea4f236ccadc51590b38af0357a331d51fa2",
         "version" : "6.10.2"
+      }
+    },
+    {
+      "identity" : "swiftlintplugins",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/SimplyDanny/SwiftLintPlugins",
+      "state" : {
+        "revision" : "ef7d692fc6706e8f5628e26bcafaefa445c58a97",
+        "version" : "0.65.1"
       }
     }
   ],

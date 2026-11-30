@@ -22,7 +22,11 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
         FirebaseApp.configure()
         #if DEBUG
         if let app = FirebaseApp.app() {
-            print("[Firebase audit] project=\(app.options.projectID ?? "unknown"), appID=\(app.options.googleAppID), bundle=\(Bundle.main.bundleIdentifier ?? "unknown")")
+            print(
+                "[Firebase audit] project=\(app.options.projectID ?? "unknown"), "
+                    + "appID=\(app.options.googleAppID), "
+                    + "bundle=\(Bundle.main.bundleIdentifier ?? "unknown")"
+            )
         }
         print("[Firebase audit] Crashlytics collection enabled=\(Crashlytics.crashlytics().isCrashlyticsCollectionEnabled())")
         #endif
@@ -31,7 +35,11 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
 
     // MARK: UISceneSession Lifecycle
 
-    func application(_ application: UIApplication, configurationForConnecting connectingSceneSession: UISceneSession, options: UIScene.ConnectionOptions) -> UISceneConfiguration {
+    func application(
+        _ application: UIApplication,
+        configurationForConnecting connectingSceneSession: UISceneSession,
+        options: UIScene.ConnectionOptions
+    ) -> UISceneConfiguration {
         // Called when a new scene session is being created.
         // Use this method to select a configuration to create the new scene with.
         return UISceneConfiguration(name: "Default Configuration", sessionRole: connectingSceneSession.role)
